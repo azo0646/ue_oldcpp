@@ -1,0 +1,222 @@
+Begin Map
+   Begin Level
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Floor_Marble Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Floor_Marble'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Floor_Marble.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial'"
+            RelativeLocation=(X=0.000000,Y=0.000000,Z=-2.500000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=10.400000,Y=10.400000,Z=0.050000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="BlockAll")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="ArenaFloor"
+         ActorLabel="Floor_Marble"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Cup_Blue Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Cup_Blue'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Cup_Blue.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_Cup.SM_Cup'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_LED_Cyan.M_LED_Cyan'"
+            RelativeLocation=(X=180.000000,Y=0.000000,Z=22.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Movable
+            BodyInstance=(CollisionProfileName="PhysicsActor",bSimulatePhysics=True,bEnableGravity=True,bOverrideMass=True,MassInKgOverride=1.000000,LinearDamping=2.000000,AngularDamping=5.000000,bLockXRotation=True,bLockYRotation=True,bUseCCD=True)
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="CupBlue"
+         ActorLabel="Cup_Blue"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Cup_Red Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Cup_Red'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Cup_Red.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_Cup.SM_Cup'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_LED_Red.M_LED_Red'"
+            RelativeLocation=(X=0.000000,Y=270.000000,Z=22.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Movable
+            BodyInstance=(CollisionProfileName="PhysicsActor",bSimulatePhysics=True,bEnableGravity=True,bOverrideMass=True,MassInKgOverride=1.000000,LinearDamping=2.000000,AngularDamping=5.000000,bLockXRotation=True,bLockYRotation=True,bUseCCD=True)
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="CupRed"
+         ActorLabel="Cup_Red"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Goal_Blue Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Goal_Blue'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Goal_Blue.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_LED_Cyan.M_LED_Cyan'"
+            RelativeLocation=(X=360.000000,Y=0.000000,Z=0.600000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.500000,Y=1.500000,Z=0.012000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="NoCollision")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="GoalBlue"
+         ActorLabel="Goal_Blue"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Fence_North Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_North'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_North.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_WireFence.SM_WireFence'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=0.000000,Y=500.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="NoCollision")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="FenceVisual"
+         ActorLabel="Fence_North"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Wall_North Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_North'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_North.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=0.000000,Y=500.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=10.000000,Y=0.040000,Z=0.700000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="BlockAll")
+            bVisible=False
+            bHiddenInGame=True
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         bHidden=True
+         Tags(0)="ArenaWall"
+         ActorLabel="Wall_North"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Fence_South Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_South'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_South.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_WireFence.SM_WireFence'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=0.000000,Y=-500.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="NoCollision")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="FenceVisual"
+         ActorLabel="Fence_South"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Wall_South Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_South'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_South.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=0.000000,Y=-500.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=0.000000,Roll=0.000000)
+            RelativeScale3D=(X=10.000000,Y=0.040000,Z=0.700000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="BlockAll")
+            bVisible=False
+            bHiddenInGame=True
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         bHidden=True
+         Tags(0)="ArenaWall"
+         ActorLabel="Wall_South"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Fence_East Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_East'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_East.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_WireFence.SM_WireFence'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=500.000000,Y=0.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=90.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="NoCollision")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="FenceVisual"
+         ActorLabel="Fence_East"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Wall_East Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_East'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_East.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=500.000000,Y=0.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=90.000000,Roll=0.000000)
+            RelativeScale3D=(X=10.000000,Y=0.040000,Z=0.700000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="BlockAll")
+            bVisible=False
+            bHiddenInGame=True
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         bHidden=True
+         Tags(0)="ArenaWall"
+         ActorLabel="Wall_East"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Fence_West Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_West'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Fence_West.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Game/RobotLearning/Art/SM_WireFence.SM_WireFence'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=-500.000000,Y=0.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=90.000000,Roll=0.000000)
+            RelativeScale3D=(X=1.000000,Y=1.000000,Z=1.000000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="NoCollision")
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         Tags(0)="FenceVisual"
+         ActorLabel="Fence_West"
+      End Actor
+      Begin Actor Class=/Script/Engine.StaticMeshActor Name=RL03_Wall_West Archetype="/Script/Engine.StaticMeshActor'/Script/Engine.Default__StaticMeshActor'" ExportPath="/Script/Engine.StaticMeshActor'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_West'"
+         Begin Object Class=/Script/Engine.StaticMeshComponent Name="StaticMeshComponent0" Archetype="/Script/Engine.StaticMeshComponent'/Script/Engine.Default__StaticMeshActor:StaticMeshComponent0'" ExportPath="/Script/Engine.StaticMeshComponent'/Game/L_Training.L_Training:PersistentLevel.RL03_Wall_West.StaticMeshComponent0'"
+         End Object
+         Begin Object Name="StaticMeshComponent0"
+            StaticMesh="/Script/Engine.StaticMesh'/Engine/BasicShapes/Cube.Cube'"
+            OverrideMaterials(0)="/Script/Engine.Material'/Game/RobotLearning/Materials/M_Metal_Graphite.M_Metal_Graphite'"
+            RelativeLocation=(X=-500.000000,Y=0.000000,Z=35.000000)
+            RelativeRotation=(Pitch=0.000000,Yaw=90.000000,Roll=0.000000)
+            RelativeScale3D=(X=10.000000,Y=0.040000,Z=0.700000)
+            Mobility=Static
+            BodyInstance=(CollisionProfileName="BlockAll")
+            bVisible=False
+            bHiddenInGame=True
+         End Object
+         StaticMeshComponent="StaticMeshComponent0"
+         RootComponent="StaticMeshComponent0"
+         bHidden=True
+         Tags(0)="ArenaWall"
+         ActorLabel="Wall_West"
+      End Actor
+   End Level
+   Begin Surface
+   End Surface
+End Map

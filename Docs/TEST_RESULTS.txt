@@ -1,0 +1,3 @@
+PASS: independent C++ reward assertions (10), JSON descriptor, module files, observation dimension, source delimiter counts, synthetic metrics calculation.
+NOT RUN: Unreal Build Tool, UnrealHeaderTool, Blueprint compile, PIE, Chaos physics, PPO and inference.
+Reconstructed source package; not byte-identical to the original.

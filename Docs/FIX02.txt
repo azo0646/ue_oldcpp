@@ -1,0 +1,7 @@
+FIX02 — Blueprint callback override construction
+Based on FIX01 archive. Header layout retained.
+Changed inherited graph creation to the UClass overload with the native owner class.
+Explicitly bound entry/result references to the native UFunction and reconstructed nodes.
+Added per-override pin counts and available pin names in error logs.
+Use a fresh extraction folder; do not reuse half-generated assets.
+UE 5.6.1 C++ compile, Blueprint compile, PIE and PPO have NOT been run for FIX02.

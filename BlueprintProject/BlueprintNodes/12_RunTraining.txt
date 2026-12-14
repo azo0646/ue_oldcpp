@@ -1,0 +1,42 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableGet Name="K2Node_VariableGet_1500"
+VariableReference=(MemberName="TrainerRef",bSelfContext=True)
+NodePosX=0
+NodePosY=210
+NodeGuid=A17E1200000000000000000000000011
+CustomProperties Pin (PinId=A17E1200000000000000000000000001,PinName="TrainerRef",Direction="EGPD_Output",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/LearningAgentsTraining.LearningAgentsPPOTrainer'",LinkedTo=(K2Node_CallFunction_1501 A17E1200000000000000000000000004,K2Node_CallFunction_1503 A17E120000000000000000000000000C,),)
+CustomProperties Pin (PinId=A17E1200000000000000000000000002,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/RobotLearning/Blueprints/BP_RL_Manager.BP_RL_Manager_C'",bHidden=True,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1501"
+bIsPureFunc=True
+bDefaultsToPureFunc=True
+FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",MemberName="IsValid")
+NodePosX=300
+NodePosY=200
+NodeGuid=A17E1200000000000000000000000012
+CustomProperties Pin (PinId=A17E1200000000000000000000000003,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'",DefaultObject="/Script/Engine.Default__KismetSystemLibrary",bHidden=True,)
+CustomProperties Pin (PinId=A17E1200000000000000000000000004,PinName="Object",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/CoreUObject.Object'",LinkedTo=(K2Node_VariableGet_1500 A17E1200000000000000000000000001,),)
+CustomProperties Pin (PinId=A17E1200000000000000000000000005,PinName="ReturnValue",Direction="EGPD_Output",PinType.PinCategory="bool",LinkedTo=(K2Node_IfThenElse_1502 A17E1200000000000000000000000007,),)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_1502"
+
+NodePosX=620
+NodePosY=0
+NodeGuid=A17E1200000000000000000000000013
+CustomProperties Pin (PinId=A17E1200000000000000000000000006,PinName="execute",PinType.PinCategory="exec",)
+CustomProperties Pin (PinId=A17E1200000000000000000000000007,PinName="Condition",PinType.PinCategory="bool",LinkedTo=(K2Node_CallFunction_1501 A17E1200000000000000000000000005,),)
+CustomProperties Pin (PinId=A17E1200000000000000000000000008,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",LinkedTo=(K2Node_CallFunction_1503 A17E120000000000000000000000000A,),)
+CustomProperties Pin (PinId=A17E1200000000000000000000000009,PinName="else",Direction="EGPD_Output",PinType.PinCategory="exec",)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1503"
+FunctionReference=(MemberParent="/Script/CoreUObject.Class'/Script/LearningAgentsTraining.LearningAgentsPPOTrainer'",MemberName="RunTraining")
+NodePosX=930
+NodePosY=0
+NodeGuid=A17E1200000000000000000000000014
+CustomProperties Pin (PinId=A17E120000000000000000000000000A,PinName="execute",PinType.PinCategory="exec",LinkedTo=(K2Node_IfThenElse_1502 A17E1200000000000000000000000008,),)
+CustomProperties Pin (PinId=A17E120000000000000000000000000B,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+CustomProperties Pin (PinId=A17E120000000000000000000000000C,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/CoreUObject.Class'/Script/LearningAgentsTraining.LearningAgentsPPOTrainer'",LinkedTo=(K2Node_VariableGet_1500 A17E1200000000000000000000000001,),)
+CustomProperties Pin (PinId=A17E120000000000000000000000000D,PinName="TrainerTrainingSettings",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/LearningAgentsTraining.LearningAgentsPPOTrainingSettings'",PinType.bIsReference=True,PinType.bIsConst=True,)
+CustomProperties Pin (PinId=A17E120000000000000000000000000E,PinName="TrainingGameSettings",PinType.PinCategory="struct",PinType.PinSubCategoryObject="/Script/CoreUObject.ScriptStruct'/Script/LearningAgentsTraining.LearningAgentsTrainingGameSettings'",PinType.bIsReference=True,PinType.bIsConst=True,)
+CustomProperties Pin (PinId=A17E120000000000000000000000000F,PinName="bResetAgentsOnBegin",PinType.PinCategory="bool",DefaultValue="true",)
+CustomProperties Pin (PinId=A17E1200000000000000000000000010,PinName="bResetAgentsOnUpdate",PinType.PinCategory="bool",DefaultValue="true",)
+End Object

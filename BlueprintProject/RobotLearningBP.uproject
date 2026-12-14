@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.6",
+  "Category": "Robotics",
+  "Description": "Blueprint-only RL migration starter (not a playable project yet)",
+  "Plugins": [
+    {
+      "Name": "LearningAgents",
+      "Enabled": true
+    }
+  ]
+}

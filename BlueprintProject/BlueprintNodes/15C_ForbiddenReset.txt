@@ -1,0 +1,11 @@
+Begin Object Class=/Script/BlueprintGraph.K2Node_VariableSet Name="K2Node_VariableSet_1800"
+VariableReference=(MemberParent="/Script/Engine.BlueprintGeneratedClass'/Game/RobotLearning/Blueprints/BP_Robot_RL.BP_Robot_RL_C'",MemberName="ForbiddenContact")
+NodePosX=0
+NodePosY=0
+NodeGuid=A17E1500000000000000000000000017
+CustomProperties Pin (PinId=A17E1500000000000000000000000012,PinName="execute",PinType.PinCategory="exec",)
+CustomProperties Pin (PinId=A17E1500000000000000000000000013,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",)
+CustomProperties Pin (PinId=A17E1500000000000000000000000014,PinName="ForbiddenContact",PinType.PinCategory="bool",DefaultValue="false",)
+CustomProperties Pin (PinId=A17E1500000000000000000000000015,PinName="Output_Get",Direction="EGPD_Output",PinType.PinCategory="bool",)
+CustomProperties Pin (PinId=A17E1500000000000000000000000016,PinName="self",PinType.PinCategory="object",PinType.PinSubCategoryObject="/Script/Engine.BlueprintGeneratedClass'/Game/RobotLearning/Blueprints/BP_Robot_RL.BP_Robot_RL_C'",)
+End Object
